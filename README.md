@@ -344,7 +344,6 @@ const char htmlPage[] PROGMEM = R"rawliteral(
       </div>
       <input type="range" class="cyan-slider" min="5" max="255" value="255" oninput="setBright(this.value)">
     </div>
-
     <div class="slider-card purple-border">
       <div class="slider-top">
         <div class="slider-title">
@@ -421,7 +420,6 @@ const char htmlPage[] PROGMEM = R"rawliteral(
       </div>
       <div class="leds-grid" id="ledGrid"></div>
     </div>
-
     <div class="panel" style="margin-bottom:0;">
       <div class="panel-title">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2">
